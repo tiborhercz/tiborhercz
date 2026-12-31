@@ -8,12 +8,12 @@ For me, technology is more than just a profession. It's something I genuinely en
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/tiborhercz/)
 
-## 📝 [Blog posts](https://tiborhercz.com/)
+## 📝 [Selected blog posts](https://tiborhercz.com/)
 
-- [How to: Deploy Terraform to AWS with GitHub Actions authenticated with OpenID Connect](https://tiborhercz.com/how-to-deploy-terraform-to-aws-with-github-actions-authenticated-with-openid-connect/)
-- [What happens when you leak AWS credentials and how AWS minimizes the damage ](https://tiborhercz.com/what-happens-when-you-leak-aws-credentials-and-how-aws-minimizes-the-damage/)
-- [How to interconnect on-premises network and multiple AWS VPCs](https://tiborhercz.com/how-to-interconnect-on-premises-network-and-multiple-aws-vpcs/)
+- [What happens when you leak AWS credentials and how AWS minimizes the damage](https://tiborhercz.com/what-happens-when-you-leak-aws-credentials-and-how-aws-minimizes-the-damage/)
+- [Deploy Terraform to AWS with GitHub Actions and OpenID Connect](https://tiborhercz.com/how-to-deploy-terraform-to-aws-with-github-actions-authenticated-with-openid-connect/)
+- [How to interconnect on-premises networks and multiple AWS VPCs](https://tiborhercz.com/how-to-interconnect-on-premises-network-and-multiple-aws-vpcs/)
 - [CloudFormation Custom Resource: Transit Gateway Peering Accepter](https://tiborhercz.com/cloudformation-custom-resource-transit-gateway-peering-accepter/)
-- [Golang WebAssembly ](https://tiborhercz.com/golang-webassembly/)
-- [Best practices for S3 web hosting and explaining why](https://tiborhercz.com/best-practices-for-s3-web-hosting-and-explaining-why/)
-- [S3 website: Why your domain name and bucket name must be identical](https://tiborhercz.com/s3-website-why-your-domain-and-bucket-name-must-be-identical/)
+- [Golang WebAssembly](https://tiborhercz.com/golang-webassembly/)
+
+More articles on [tiborhercz.com](https://tiborhercz.com/).
