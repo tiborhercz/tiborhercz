@@ -1,6 +1,10 @@
-Hi there 👋,
+Hi there 👋
 
-My name is Tibor Hercz I am a Cloud Architect & Software engineer.
+I'm Tibor Hercz, a Staff Engineer and technology enthusiast passionate about software engineering, architecture, platforms, cloud and AI.
+
+I enjoy designing and building scalable systems, creating developer tools and exploring new technologies. I'm particularly passionate about security, simplifying complex systems and improving the way engineers build and deliver software.
+
+For me, technology is more than just a profession. It's something I genuinely enjoy exploring, learning and building with.
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/tiborhercz/)
 
