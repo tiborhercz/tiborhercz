@@ -1,8 +1,8 @@
 Hi there 👋
 
-I'm Tibor Hercz, a Staff Engineer and technology enthusiast passionate about software engineering, architecture, platforms, cloud and AI.
+I'm Tibor Hercz, a Staff Engineer and technology enthusiast with a passion for infrastructure, software engineering, architecture, cloud and AI.
 
-I enjoy designing and building scalable systems, creating developer tools and exploring new technologies. I'm particularly passionate about security, simplifying complex systems and improving the way engineers build and deliver software.
+I enjoy designing and building scalable and secure systems, developing internal tools, automating engineering workflows and exploring new technologies. I'm particularly interested in security, platform engineering, DevOps and simplifying the way engineers build, deliver and operate software.
 
 For me, technology is more than just a profession. It's something I genuinely enjoy exploring, learning and building with.
 
